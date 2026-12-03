@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "source": "https://p.eagate.573.jp/game/kimetsu/bslash/news/index.html",
   "items": [
+    {
+      "date": "2026.12.02",
+      "title": "3弾カードリスト公開！",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/card/index.html?part=3"
+    },
     {
       "date": "2026.11.25",
       "title": "バージョンアップのお知らせ",
@@ -19,7 +24,7 @@
     },
     {
       "date": "2026.11.16",
-      "title": "全員もらえる！スペシャルカードキャンペーン開催！ ゲームをプレーして熱く燃える煉獄杏寿郎をゲットしよう！",
+      "title": "全員もらえる！スペシャルカードキャンペーン開催！ ゲームをプレーして熱く燃える煉󠄁獄杏寿郎をゲットしよう！",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/campaign/2/index.html"
     },
     {
@@ -96,11 +101,6 @@
       "date": "2026.09.18",
       "title": "Vジャンプ11月特大号の付録にしのぶのPRカードが登場！",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/0918.html"
-    },
-    {
-      "date": "2026.09.18",
-      "title": "｢ランクマッチ」の解禁が9月24日（木）10時からに決定！！",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/howto/mode_vs.html"
     }
   ]
 }
