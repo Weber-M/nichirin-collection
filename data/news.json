@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "https://p.eagate.573.jp/game/kimetsu/bslash/news/index.html",
   "items": [
+    {
+      "date": "2026.12.04",
+      "title": "最強ジャンプ1月号の付録に猗窩座のPRカードが登場！",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1204.html"
+    },
+    {
+      "date": "2026.12.03",
+      "title": "3弾稼働にあわせたアイテム追加とゲーム調整のお知らせ",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1203.html"
+    },
     {
       "date": "2026.12.02",
       "title": "3弾カードリスト公開！",
@@ -91,16 +101,6 @@
       "date": "2026.09.25",
       "title": "不具合対応のお知らせ",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/0925.html"
-    },
-    {
-      "date": "2026.09.24",
-      "title": "現在確認されている不具合につきまして",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/0924.html"
-    },
-    {
-      "date": "2026.09.18",
-      "title": "Vジャンプ11月特大号の付録にしのぶのPRカードが登場！",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/0918.html"
     }
   ]
 }
