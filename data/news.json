@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "https://p.eagate.573.jp/game/kimetsu/bslash/news/index.html",
   "items": [
+    {
+      "date": "2026.12.07",
+      "title": "ランクマッチ調整のお知らせ",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1207.html"
+    },
+    {
+      "date": "2026.12.07",
+      "title": "ランクマッチシーズン2の開催期間とアイテムを公開！",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/event/rankmatch/002/index.html"
+    },
     {
       "date": "2026.12.04",
       "title": "最強ジャンプ1月号の付録に猗窩座のPRカードが登場！",
@@ -91,16 +101,6 @@
       "date": "2026.10.09",
       "title": "ランクマッチシーズン1の開催期間とアイテムを公開！",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/event/rankmatch/001/index.html"
-    },
-    {
-      "date": "2026.10.06",
-      "title": "バージョンアップのお知らせ",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1006.html"
-    },
-    {
-      "date": "2026.09.25",
-      "title": "不具合対応のお知らせ",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/0925.html"
     }
   ]
 }
