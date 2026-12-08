@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "source": "https://p.eagate.573.jp/game/kimetsu/bslash/news/index.html",
   "items": [
+    {
+      "date": "2026.12.08",
+      "title": "バージョンアップのお知らせ",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1208.html"
+    },
     {
       "date": "2026.12.07",
       "title": "ランクマッチ調整のお知らせ",
@@ -96,11 +101,6 @@
       "date": "2026.10.14",
       "title": "バージョンアップのお知らせ",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1014.html"
-    },
-    {
-      "date": "2026.10.09",
-      "title": "ランクマッチシーズン1の開催期間とアイテムを公開！",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/event/rankmatch/001/index.html"
     }
   ]
 }
