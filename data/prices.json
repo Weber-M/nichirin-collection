@@ -14,7 +14,7 @@
     "checkedOn": "2026-10-21"
   },
   "mercariImportPolicy": "Manual observations only. Active asks and sold listings are separate. A sold listing's displayed price is not guaranteed to equal the final transaction amount.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "cards": {
     "P01-001": {
       "price": 3980,
@@ -83,7 +83,7 @@
     },
     "P01-002": {
       "price": 600,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -104,8 +104,8 @@
           "source": "TCG Library all",
           "price": 600,
           "url": "https://tcg-library.com/products/kamado-tanjiro-p01-002-pr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|P01-002|600|https://tcg-library.com/products/kamado-tanjiro-p01-002-pr"
@@ -614,6 +614,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 600,
+          "average": 600,
+          "cheapest": 600,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 600,
           "average": 600,
           "cheapest": 600,
@@ -1194,6 +1203,16 @@
           "cheapest": 600,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 600,
+          "median": 600,
+          "average": 600,
+          "cheapest": 600,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 600,
@@ -1203,7 +1222,7 @@
     },
     "P01-003": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -1224,8 +1243,8 @@
           "source": "TCG Library all",
           "price": 100,
           "url": "https://tcg-library.com/products/rui-p01-003-pr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|P01-003|100|https://tcg-library.com/products/rui-p01-003-pr"
@@ -1734,6 +1753,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -2314,6 +2342,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -2404,7 +2442,7 @@
     },
     "A01-001": {
       "price": 900,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -2425,8 +2463,8 @@
           "source": "TCG Library A01",
           "price": 900,
           "url": "https://tcg-library.com/products/kamado-tanjiro-a01-001-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-001|900|https://tcg-library.com/products/kamado-tanjiro-a01-001-ur"
@@ -2950,6 +2988,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 900,
+          "average": 900,
+          "cheapest": 900,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 900,
           "average": 900,
           "cheapest": 900,
@@ -3509,6 +3556,16 @@
           "cheapest": 900,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 900,
+          "median": 900,
+          "average": 900,
+          "cheapest": 900,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 900,
@@ -3518,7 +3575,7 @@
     },
     "A01-002": {
       "price": 6200,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -3539,8 +3596,8 @@
           "source": "TCG Library A01",
           "price": 6200,
           "url": "https://tcg-library.com/products/kamado-tanjiro-a01-002-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-002|6200|https://tcg-library.com/products/kamado-tanjiro-a01-002-ur"
@@ -4153,6 +4210,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 6200,
+          "average": 6200,
+          "cheapest": 6200,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 6200,
           "average": 6200,
           "cheapest": 6200,
@@ -5102,6 +5168,16 @@
           "cheapest": 6200,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 6200,
+          "median": 6200,
+          "average": 6200,
+          "cheapest": 6200,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 6200,
@@ -5111,7 +5187,7 @@
     },
     "A01-003": {
       "price": 600,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -5132,8 +5208,8 @@
           "source": "TCG Library A01",
           "price": 600,
           "url": "https://tcg-library.com/products/kamado-nezuko-a01-003-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-003|600|https://tcg-library.com/products/kamado-nezuko-a01-003-ur"
@@ -5743,6 +5819,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 600,
+          "average": 600,
+          "cheapest": 600,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 600,
           "average": 600,
           "cheapest": 600,
@@ -6792,6 +6877,16 @@
           "cheapest": 600,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 600,
+          "median": 600,
+          "average": 600,
+          "cheapest": 600,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 600,
@@ -6801,7 +6896,7 @@
     },
     "A01-004": {
       "price": 6900,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -6822,8 +6917,8 @@
           "source": "TCG Library A01",
           "price": 6900,
           "url": "https://tcg-library.com/products/kamado-nezuko-a01-004-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-004|6900|https://tcg-library.com/products/kamado-nezuko-a01-004-ur"
@@ -7414,6 +7509,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 6900,
+          "average": 6900,
+          "cheapest": 6900,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 6900,
           "average": 6900,
           "cheapest": 6900,
@@ -8373,6 +8477,16 @@
           "cheapest": 6900,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 6900,
+          "median": 6900,
+          "average": 6900,
+          "cheapest": 6900,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 6900,
@@ -8382,7 +8496,7 @@
     },
     "A01-005": {
       "price": 700,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -8403,8 +8517,8 @@
           "source": "TCG Library A01",
           "price": 700,
           "url": "https://tcg-library.com/products/agatsuma-zenitsu-a01-005-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-005|700|https://tcg-library.com/products/agatsuma-zenitsu-a01-005-ur"
@@ -9003,6 +9117,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 700,
+          "average": 700,
+          "cheapest": 700,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 700,
           "average": 700,
           "cheapest": 700,
@@ -10042,6 +10165,16 @@
           "cheapest": 700,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 700,
+          "median": 700,
+          "average": 700,
+          "cheapest": 700,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 700,
@@ -10051,7 +10184,7 @@
     },
     "A01-006": {
       "price": 300,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -10072,8 +10205,8 @@
           "source": "TCG Library A01",
           "price": 300,
           "url": "https://tcg-library.com/products/hashibira-inosuke-a01-006-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-006|300|https://tcg-library.com/products/hashibira-inosuke-a01-006-ur"
@@ -10694,6 +10827,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 300,
+          "average": 300,
+          "cheapest": 300,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 300,
           "average": 300,
           "cheapest": 300,
@@ -11743,6 +11885,16 @@
           "cheapest": 300,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 300,
+          "median": 300,
+          "average": 300,
+          "cheapest": 300,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 300,
@@ -11752,7 +11904,7 @@
     },
     "A01-007": {
       "price": 1000,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -11773,8 +11925,8 @@
           "source": "TCG Library A01",
           "price": 1000,
           "url": "https://tcg-library.com/products/tomioka-giyu-a01-007-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-007|1000|https://tcg-library.com/products/tomioka-giyu-a01-007-ur"
@@ -12373,6 +12525,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 1000,
+          "average": 1000,
+          "cheapest": 1000,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 1000,
           "average": 1000,
           "cheapest": 1000,
@@ -13412,6 +13573,16 @@
           "cheapest": 1000,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 1000,
+          "median": 1000,
+          "average": 1000,
+          "cheapest": 1000,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 1000,
@@ -13421,7 +13592,7 @@
     },
     "A01-008": {
       "price": 9400,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -13442,8 +13613,8 @@
           "source": "TCG Library A01",
           "price": 9400,
           "url": "https://tcg-library.com/products/tomioka-giyu-a01-008-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-008|9400|https://tcg-library.com/products/tomioka-giyu-a01-008-ur"
@@ -14089,6 +14260,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 9400,
+          "average": 9400,
+          "cheapest": 9400,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 9400,
           "average": 9400,
           "cheapest": 9400,
@@ -15058,6 +15238,16 @@
           "cheapest": 9400,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 9400,
+          "median": 9400,
+          "average": 9400,
+          "cheapest": 9400,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 9400,
@@ -15067,7 +15257,7 @@
     },
     "A01-009": {
       "price": 900,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -15088,8 +15278,8 @@
           "source": "TCG Library A01",
           "price": 900,
           "url": "https://tcg-library.com/products/kocho-shinobu-a01-009-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-009|900|https://tcg-library.com/products/kocho-shinobu-a01-009-ur"
@@ -15688,6 +15878,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 900,
+          "average": 900,
+          "cheapest": 900,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 900,
           "average": 900,
           "cheapest": 900,
@@ -16547,6 +16746,16 @@
           "cheapest": 900,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 900,
+          "median": 900,
+          "average": 900,
+          "cheapest": 900,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 900,
@@ -16556,7 +16765,7 @@
     },
     "A01-010": {
       "price": 7200,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -16577,8 +16786,8 @@
           "source": "TCG Library A01",
           "price": 7200,
           "url": "https://tcg-library.com/products/kocho-shinobu-a01-010-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-010|7200|https://tcg-library.com/products/kocho-shinobu-a01-010-ur"
@@ -17105,6 +17314,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 7200,
+          "average": 7200,
+          "cheapest": 7200,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 7200,
           "average": 7200,
           "cheapest": 7200,
@@ -17664,6 +17882,16 @@
           "cheapest": 7200,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 7200,
+          "median": 7200,
+          "average": 7200,
+          "cheapest": 7200,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 7200,
@@ -17673,7 +17901,7 @@
     },
     "A01-011": {
       "price": 300,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -17694,8 +17922,8 @@
           "source": "TCG Library A01",
           "price": 300,
           "url": "https://tcg-library.com/products/rui-a01-011-ur",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-011|300|https://tcg-library.com/products/rui-a01-011-ur"
@@ -18283,6 +18511,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 300,
+          "average": 300,
+          "cheapest": 300,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 300,
           "average": 300,
           "cheapest": 300,
@@ -19342,6 +19579,16 @@
           "cheapest": 300,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 300,
+          "median": 300,
+          "average": 300,
+          "cheapest": 300,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 300,
@@ -19351,7 +19598,7 @@
     },
     "A01-012": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -19372,8 +19619,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kamado-tanjiro-a01-012-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-012|100|https://tcg-library.com/products/kamado-tanjiro-a01-012-sr"
@@ -19928,6 +20175,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -20977,6 +21233,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -20986,7 +21252,7 @@
     },
     "A01-013": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -21007,8 +21273,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kamado-nezuko-a01-013-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-013|100|https://tcg-library.com/products/kamado-nezuko-a01-013-sr"
@@ -21563,6 +21829,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -22622,6 +22897,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -22631,7 +22916,7 @@
     },
     "A01-014": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -22652,8 +22937,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/agatsuma-zenitsu-a01-014-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-014|100|https://tcg-library.com/products/agatsuma-zenitsu-a01-014-sr"
@@ -23197,6 +23482,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -24246,6 +24540,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -24255,7 +24559,7 @@
     },
     "A01-015": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -24276,8 +24580,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/hashibira-inosuke-a01-015-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-015|100|https://tcg-library.com/products/hashibira-inosuke-a01-015-sr"
@@ -24839,6 +25143,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -25918,6 +26231,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -25927,7 +26250,7 @@
     },
     "A01-016": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -25948,8 +26271,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/tomioka-giyu-a01-016-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-016|100|https://tcg-library.com/products/tomioka-giyu-a01-016-sr"
@@ -26504,6 +26827,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -27563,6 +27895,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -27572,7 +27914,7 @@
     },
     "A01-017": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -27593,8 +27935,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kocho-shinobu-a01-017-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-017|100|https://tcg-library.com/products/kocho-shinobu-a01-017-sr"
@@ -28182,6 +28524,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -29231,6 +29582,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -29240,7 +29601,7 @@
     },
     "A01-018": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -29261,8 +29622,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/sabito-a01-018-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-018|100|https://tcg-library.com/products/sabito-a01-018-sr"
@@ -29905,6 +30266,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -30964,6 +31334,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -30973,7 +31353,7 @@
     },
     "A01-019": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -30994,8 +31374,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/rui-a01-019-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-019|100|https://tcg-library.com/products/rui-a01-019-sr"
@@ -31550,6 +31930,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -32609,6 +32998,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -32618,7 +33017,7 @@
     },
     "A01-020": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -32639,8 +33038,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kamado-tanjiro-a01-020-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-020|100|https://tcg-library.com/products/kamado-tanjiro-a01-020-r"
@@ -33195,6 +33594,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -34254,6 +34662,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -34263,7 +34681,7 @@
     },
     "A01-021": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -34284,8 +34702,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kamado-nezuko-a01-021-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-021|100|https://tcg-library.com/products/kamado-nezuko-a01-021-r"
@@ -34840,6 +35258,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -35899,6 +36326,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -35908,7 +36345,7 @@
     },
     "A01-022": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -35929,8 +36366,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/agatsuma-zenitsu-a01-022-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-022|100|https://tcg-library.com/products/agatsuma-zenitsu-a01-022-r"
@@ -36485,6 +36922,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -37544,6 +37990,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -37553,7 +38009,7 @@
     },
     "A01-023": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -37574,8 +38030,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/hashibira-inosuke-a01-023-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-023|100|https://tcg-library.com/products/hashibira-inosuke-a01-023-r"
@@ -38193,6 +38649,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -39322,6 +39787,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -39331,7 +39806,7 @@
     },
     "A01-024": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -39352,8 +39827,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/shinazugawa-genya-a01-024-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-024|100|https://tcg-library.com/products/shinazugawa-genya-a01-024-r"
@@ -39971,6 +40446,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -41100,6 +41584,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -41109,7 +41603,7 @@
     },
     "A01-025": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -41130,8 +41624,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/tomioka-giyu-a01-025-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-025|100|https://tcg-library.com/products/tomioka-giyu-a01-025-r"
@@ -41697,6 +42191,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -42756,6 +43259,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -42765,7 +43278,7 @@
     },
     "A01-026": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -42786,8 +43299,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kocho-shinobu-a01-026-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-026|100|https://tcg-library.com/products/kocho-shinobu-a01-026-r"
@@ -43342,6 +43855,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -44401,6 +44923,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -44410,7 +44942,7 @@
     },
     "A01-027": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -44431,8 +44963,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/urokodaki-sakonji-a01-027-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-027|100|https://tcg-library.com/products/urokodaki-sakonji-a01-027-r"
@@ -44987,6 +45519,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -46036,6 +46577,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -46045,7 +46596,7 @@
     },
     "A01-028": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -46066,8 +46617,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/makomo-a01-028-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-028|100|https://tcg-library.com/products/makomo-a01-028-r"
@@ -46622,6 +47173,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -47681,6 +48241,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -47690,7 +48260,7 @@
     },
     "A01-029": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -47711,8 +48281,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/teoni-a01-029-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-029|100|https://tcg-library.com/products/teoni-a01-029-r"
@@ -48330,6 +48900,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -49459,6 +50038,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -49468,7 +50057,7 @@
     },
     "A01-030": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -49489,8 +50078,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/susamaru-a01-030-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-030|100|https://tcg-library.com/products/susamaru-a01-030-r"
@@ -50108,6 +50697,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -51237,6 +51835,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -51246,7 +51854,7 @@
     },
     "A01-031": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -51267,8 +51875,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/yahaba-a01-031-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-031|100|https://tcg-library.com/products/yahaba-a01-031-r"
@@ -51886,6 +52494,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -53015,6 +53632,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -53024,7 +53651,7 @@
     },
     "A01-032": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -53045,8 +53672,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kamado-tanjiro-a01-032-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-032|100|https://tcg-library.com/products/kamado-tanjiro-a01-032-c"
@@ -53601,6 +54228,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -54660,6 +55296,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -54669,7 +55315,7 @@
     },
     "A01-033": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -54690,8 +55336,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kamado-nezuko-a01-033-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-033|100|https://tcg-library.com/products/kamado-nezuko-a01-033-c"
@@ -55246,6 +55892,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -56305,6 +56960,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -56314,7 +56979,7 @@
     },
     "A01-034": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -56335,8 +57000,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/agatsuma-zenitsu-a01-034-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-034|100|https://tcg-library.com/products/agatsuma-zenitsu-a01-034-c"
@@ -56891,6 +57556,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -57950,6 +58624,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -57959,7 +58643,7 @@
     },
     "A01-035": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -57980,8 +58664,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/hashibira-inosuke-a01-035-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-035|100|https://tcg-library.com/products/hashibira-inosuke-a01-035-c"
@@ -58599,6 +59283,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -59728,6 +60421,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -59737,7 +60440,7 @@
     },
     "A01-036": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -59758,8 +60461,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/shinazugawa-genya-a01-036-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-036|100|https://tcg-library.com/products/shinazugawa-genya-a01-036-c"
@@ -60377,6 +61080,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -61506,6 +62218,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -61515,7 +62237,7 @@
     },
     "A01-037": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -61536,8 +62258,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/tomioka-giyu-a01-037-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-037|100|https://tcg-library.com/products/tomioka-giyu-a01-037-c"
@@ -62146,6 +62868,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -63255,6 +63986,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -63264,7 +64005,7 @@
     },
     "A01-038": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -63285,8 +64026,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kocho-shinobu-a01-038-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-038|100|https://tcg-library.com/products/kocho-shinobu-a01-038-c"
@@ -63886,6 +64627,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -64975,6 +65725,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -64984,7 +65744,7 @@
     },
     "A01-039": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -65005,8 +65765,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/urokodaki-sakonji-a01-039-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-039|100|https://tcg-library.com/products/urokodaki-sakonji-a01-039-c"
@@ -65579,6 +66339,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -66628,6 +67397,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -66637,7 +67416,7 @@
     },
     "A01-040": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -66658,8 +67437,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/sabito-a01-040-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-040|100|https://tcg-library.com/products/sabito-a01-040-c"
@@ -67223,6 +68002,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -68262,6 +69050,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -68271,7 +69069,7 @@
     },
     "A01-041": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -68292,8 +69090,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/makomo-a01-041-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-041|100|https://tcg-library.com/products/makomo-a01-041-c"
@@ -68848,6 +69646,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -69877,6 +70684,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -69886,7 +70703,7 @@
     },
     "A01-042": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -69907,8 +70724,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/teoni-a01-042-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-042|100|https://tcg-library.com/products/teoni-a01-042-c"
@@ -70463,6 +71280,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -71502,6 +72328,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -71511,7 +72347,7 @@
     },
     "A01-043": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -71532,8 +72368,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/susamaru-a01-043-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-043|100|https://tcg-library.com/products/susamaru-a01-043-c"
@@ -72088,6 +72924,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -73107,6 +73952,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -73116,7 +73971,7 @@
     },
     "A01-044": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -73137,8 +73992,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/yahaba-a01-044-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-044|100|https://tcg-library.com/products/yahaba-a01-044-c"
@@ -73693,6 +74548,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -74722,6 +75586,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -74731,7 +75605,7 @@
     },
     "A01-045": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -74752,8 +75626,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/rui-a01-045-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-045|100|https://tcg-library.com/products/rui-a01-045-c"
@@ -75308,6 +76182,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -76347,6 +77230,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -76356,7 +77249,7 @@
     },
     "A01-046": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -76377,8 +77270,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kibutsuji-muzan-a01-046-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-046|100|https://tcg-library.com/products/kibutsuji-muzan-a01-046-sr"
@@ -76977,6 +77870,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -78016,6 +78918,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -78025,7 +78937,7 @@
     },
     "A01-047": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -78046,8 +78958,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/tamayo-a01-047-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-047|100|https://tcg-library.com/products/tamayo-a01-047-sr"
@@ -78657,6 +79569,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -79626,6 +80547,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -79635,7 +80566,7 @@
     },
     "A01-048": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -79656,8 +80587,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/tsuyuri-kanao-a01-048-sr",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-048|100|https://tcg-library.com/products/tsuyuri-kanao-a01-048-sr"
@@ -80289,6 +81220,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -81298,6 +82238,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -81307,7 +82257,7 @@
     },
     "A01-049": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -81328,8 +82278,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/white-hair-black-hair-a01-049-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-049|100|https://tcg-library.com/products/white-hair-black-hair-a01-049-r"
@@ -81884,6 +82834,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -82833,6 +83792,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -82842,7 +83811,7 @@
     },
     "A01-050": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -82863,8 +83832,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/yushiro-a01-050-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-050|100|https://tcg-library.com/products/yushiro-a01-050-r"
@@ -83485,6 +84454,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -84434,6 +85412,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -84443,7 +85431,7 @@
     },
     "A01-051": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -84464,8 +85452,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/spider-demon-father-a01-051-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-051|100|https://tcg-library.com/products/spider-demon-father-a01-051-r"
@@ -85020,6 +86008,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -85989,6 +86986,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -85998,7 +87005,7 @@
     },
     "A01-052": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -86019,8 +87026,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kuwajima-jigoro-a01-052-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-052|100|https://tcg-library.com/products/kuwajima-jigoro-a01-052-r"
@@ -86575,6 +87582,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -87584,6 +88600,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -87593,7 +88619,7 @@
     },
     "A01-053": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -87614,8 +88640,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/haganezuka-hotaru-a01-053-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-053|100|https://tcg-library.com/products/haganezuka-hotaru-a01-053-r"
@@ -88181,6 +89207,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -89210,6 +90245,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -89219,7 +90264,7 @@
     },
     "A01-054": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -89240,8 +90285,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kyogai-a01-054-r",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-054|100|https://tcg-library.com/products/kyogai-a01-054-r"
@@ -89796,6 +90841,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -90795,6 +91849,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -90804,7 +91868,7 @@
     },
     "A01-055": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -90825,8 +91889,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kanzaki-aoi-a01-055-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-055|100|https://tcg-library.com/products/kanzaki-aoi-a01-055-c"
@@ -91381,6 +92445,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -92390,6 +93463,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -92399,7 +93482,7 @@
     },
     "A01-056": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -92420,8 +93503,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/swordsman-marked-by-rui-a01-056-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-056|100|https://tcg-library.com/products/swordsman-marked-by-rui-a01-056-c"
@@ -92976,6 +94059,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -94015,6 +95107,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -94024,7 +95126,7 @@
     },
     "A01-057": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -94045,8 +95147,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/kiyo-sumi-naho-a01-057-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-057|100|https://tcg-library.com/products/kiyo-sumi-naho-a01-057-c"
@@ -94601,6 +95703,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -95640,6 +96751,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -95649,7 +96770,7 @@
     },
     "A01-058": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -95670,8 +96791,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/tennoji-matsuemon-a01-058-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-058|100|https://tcg-library.com/products/tennoji-matsuemon-a01-058-c"
@@ -96226,6 +97347,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -97225,6 +98355,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -97234,7 +98374,7 @@
     },
     "A01-059": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -97255,8 +98395,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/swamp-demon-a01-059-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-059|100|https://tcg-library.com/products/swamp-demon-a01-059-c"
@@ -97780,6 +98920,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -98339,6 +99488,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -98348,7 +99507,7 @@
     },
     "A01-060": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [
         {
           "name": "TCG Library",
@@ -98369,8 +99528,8 @@
           "source": "TCG Library A01",
           "price": 100,
           "url": "https://tcg-library.com/products/spider-demon-mother-a01-060-c",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "TCG Library|A01-060|100|https://tcg-library.com/products/spider-demon-mother-a01-060-c"
@@ -98894,6 +100053,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -99453,6 +100621,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "TCG Library",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -99645,7 +100823,7 @@
     },
     "A02-003": {
       "price": 280,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -99653,11 +100831,11 @@
           "source": "FullAhead",
           "price": 280,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-003|280|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|27"
+          "listingKey": "FullAhead|A02-003|280|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|26"
         },
         {
           "shop": "FullAhead",
@@ -100028,6 +101206,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 280,
+          "average": 280,
+          "cheapest": 280,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 280,
@@ -100381,6 +101568,16 @@
           "cheapest": 280,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 280,
+          "median": 280,
+          "average": 280,
+          "cheapest": 280,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 280,
@@ -100389,10 +101586,21 @@
       "shopCount": 1
     },
     "A02-004": {
-      "price": 480,
-      "updated": "2026-12-13",
+      "price": 420,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 420,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-004|420|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|27"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -100400,7 +101608,7 @@
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
           "updated": "2026-12-13",
           "observedDate": "2026-12-13",
-          "stale": false,
+          "stale": true,
           "type": "asking",
           "listingKey": "FullAhead|A02-004|480|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|28"
         },
@@ -100504,7 +101712,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-004+%E6%88%91%E5%A6%BB%E5%96%84%E9%80%B8+UR"
         }
       ],
-      "average": 480,
+      "average": 420,
       "history": [
         {
           "date": "2026-09-29",
@@ -100979,9 +102187,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 420,
+          "average": 420,
+          "cheapest": 420,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 480,
+      "marketValue": 420,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -101512,16 +102729,26 @@
           "cheapest": 480,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 420,
+          "median": 420,
+          "average": 420,
+          "cheapest": 420,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 480,
+      "weightedAverage": 420,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
     },
     "A02-005": {
       "price": 280,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -101529,11 +102756,11 @@
           "source": "FullAhead",
           "price": 280,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-005|280|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|29"
+          "listingKey": "FullAhead|A02-005|280|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|28"
         },
         {
           "shop": "FullAhead",
@@ -102097,6 +103324,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 280,
+          "average": 280,
+          "cheapest": 280,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 280,
@@ -102640,6 +103876,16 @@
           "cheapest": 280,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 280,
+          "median": 280,
+          "average": 280,
+          "cheapest": 280,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 280,
@@ -102648,10 +103894,21 @@
       "shopCount": 1
     },
     "A02-006": {
-      "price": 3780,
-      "updated": "2026-12-13",
+      "price": 3480,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 3480,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-006|3480|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|29"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -102659,7 +103916,7 @@
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
           "updated": "2026-12-13",
           "observedDate": "2026-12-13",
-          "stale": false,
+          "stale": true,
           "type": "asking",
           "listingKey": "FullAhead|A02-006|3780|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|30"
         },
@@ -102802,7 +104059,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-006+%E5%98%B4%E5%B9%B3%E4%BC%8A%E4%B9%8B%E5%8A%A9+UR"
         }
       ],
-      "average": 3780,
+      "average": 3480,
       "history": [
         {
           "date": "2026-09-29",
@@ -103223,9 +104480,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 3480,
+          "average": 3480,
+          "cheapest": 3480,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 3780,
+      "marketValue": 3480,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -103696,18 +104962,39 @@
           "cheapest": 3780,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 3480,
+          "median": 3480,
+          "average": 3480,
+          "cheapest": 3480,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 3780,
+      "weightedAverage": 3480,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
     },
     "A02-007": {
-      "price": 780,
-      "updated": "2026-12-13",
+      "price": 720,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 720,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-007|720|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|30"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -103715,7 +105002,7 @@
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
           "updated": "2026-12-13",
           "observedDate": "2026-12-13",
-          "stale": false,
+          "stale": true,
           "type": "asking",
           "listingKey": "FullAhead|A02-007|780|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|31"
         },
@@ -103852,7 +105139,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-007+%E5%86%A8%E5%B2%A1%E7%BE%A9%E5%8B%87+UR"
         }
       ],
-      "average": 780,
+      "average": 720,
       "history": [
         {
           "date": "2026-09-29",
@@ -104336,9 +105623,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 720,
+          "average": 720,
+          "cheapest": 720,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 780,
+      "marketValue": 720,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -104879,18 +106175,39 @@
           "cheapest": 780,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 720,
+          "median": 720,
+          "average": 720,
+          "cheapest": 720,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 780,
+      "weightedAverage": 720,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
     },
     "A02-008": {
-      "price": 1080,
-      "updated": "2026-12-13",
+      "price": 980,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 980,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-008|980|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|31"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -104898,7 +106215,7 @@
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
           "updated": "2026-12-13",
           "observedDate": "2026-12-13",
-          "stale": false,
+          "stale": true,
           "type": "asking",
           "listingKey": "FullAhead|A02-008|1080|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|32"
         },
@@ -105030,7 +106347,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-008+%E7%85%89%E7%8D%84%E6%9D%8F%E5%AF%BF%E9%83%8E+UR"
         }
       ],
-      "average": 1080,
+      "average": 980,
       "history": [
         {
           "date": "2026-09-29",
@@ -105478,9 +106795,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 980,
+          "average": 980,
+          "cheapest": 980,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 1080,
+      "marketValue": 980,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -105981,18 +107307,39 @@
           "cheapest": 1080,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 980,
+          "median": 980,
+          "average": 980,
+          "cheapest": 980,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 1080,
+      "weightedAverage": 980,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
     },
     "A02-009": {
-      "price": 7480,
-      "updated": "2026-12-13",
+      "price": 7280,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 7280,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-009|7280|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|32"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -106000,7 +107347,7 @@
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
           "updated": "2026-12-13",
           "observedDate": "2026-12-13",
-          "stale": false,
+          "stale": true,
           "type": "asking",
           "listingKey": "FullAhead|A02-009|7480|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|33"
         },
@@ -106231,7 +107578,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-009+%E7%85%89%E7%8D%84%E6%9D%8F%E5%AF%BF%E9%83%8E+UR"
         }
       ],
-      "average": 7480,
+      "average": 7280,
       "history": [
         {
           "date": "2026-09-29",
@@ -106688,9 +108035,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 7280,
+          "average": 7280,
+          "cheapest": 7280,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 7480,
+      "marketValue": 7280,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -107201,18 +108557,39 @@
           "cheapest": 7480,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 7280,
+          "median": 7280,
+          "average": 7280,
+          "cheapest": 7280,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 7480,
+      "weightedAverage": 7280,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
     },
     "A02-010": {
-      "price": 320,
-      "updated": "2026-12-13",
+      "price": 280,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 280,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-010|280|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|33"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -107220,7 +108597,7 @@
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
           "updated": "2026-12-13",
           "observedDate": "2026-12-13",
-          "stale": false,
+          "stale": true,
           "type": "asking",
           "listingKey": "FullAhead|A02-010|320|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|34"
         },
@@ -107324,7 +108701,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-010+%E9%AD%98%E5%A4%A2+UR"
         }
       ],
-      "average": 320,
+      "average": 280,
       "history": [
         {
           "date": "2026-09-29",
@@ -107808,9 +109185,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 280,
+          "average": 280,
+          "cheapest": 280,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 320,
+      "marketValue": 280,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -108351,9 +109737,19 @@
           "cheapest": 320,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 280,
+          "median": 280,
+          "average": 280,
+          "cheapest": 280,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 320,
+      "weightedAverage": 280,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
@@ -109440,7 +110836,7 @@
     },
     "A02-012": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -109448,11 +110844,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-012|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|35"
+          "listingKey": "FullAhead|A02-012|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|34"
         },
         {
           "shop": "FullAhead",
@@ -109988,6 +111384,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -110537,6 +111942,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -110546,7 +111961,7 @@
     },
     "A02-013": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -110554,11 +111969,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-013|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|36"
+          "listingKey": "FullAhead|A02-013|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|35"
         },
         {
           "shop": "FullAhead",
@@ -111085,6 +112500,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -111624,6 +113048,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -111633,7 +113067,7 @@
     },
     "A02-014": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -111641,11 +113075,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-014|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|37"
+          "listingKey": "FullAhead|A02-014|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|36"
         },
         {
           "shop": "FullAhead",
@@ -112181,6 +113615,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -112730,6 +114173,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -112739,7 +114192,7 @@
     },
     "A02-015": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -112747,11 +114200,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-015|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|38"
+          "listingKey": "FullAhead|A02-015|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|37"
         },
         {
           "shop": "FullAhead",
@@ -113350,6 +114803,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -113969,6 +115431,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -113978,7 +115450,7 @@
     },
     "A02-016": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -113986,11 +115458,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-016|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|39"
+          "listingKey": "FullAhead|A02-016|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|38"
         },
         {
           "shop": "FullAhead",
@@ -114552,6 +116024,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 100,
@@ -115105,6 +116586,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -115114,7 +116605,7 @@
     },
     "A02-017": {
       "price": 120,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -115122,11 +116613,11 @@
           "source": "FullAhead",
           "price": 120,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-017|120|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|40"
+          "listingKey": "FullAhead|A02-017|120|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|39"
         },
         {
           "shop": "FullAhead",
@@ -115679,6 +117170,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 120,
+          "average": 120,
+          "cheapest": 120,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 120,
@@ -116222,6 +117722,16 @@
           "cheapest": 120,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 120,
+          "median": 120,
+          "average": 120,
+          "cheapest": 120,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 120,
@@ -116231,7 +117741,7 @@
     },
     "A02-018": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -116239,11 +117749,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-018|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|41"
+          "listingKey": "FullAhead|A02-018|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|40"
         },
         {
           "shop": "FullAhead",
@@ -116807,6 +118317,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 100,
@@ -117350,6 +118869,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -117359,7 +118888,7 @@
     },
     "A02-019": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -117367,11 +118896,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-019|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|42"
+          "listingKey": "FullAhead|A02-019|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|41"
         },
         {
           "shop": "FullAhead",
@@ -117924,6 +119453,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 100,
@@ -118467,6 +120005,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -118476,7 +120024,7 @@
     },
     "A02-020": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -118484,11 +120032,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-020|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|43"
+          "listingKey": "FullAhead|A02-020|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|42"
         },
         {
           "shop": "FullAhead",
@@ -119024,6 +120572,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -119573,6 +121130,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -119582,7 +121149,7 @@
     },
     "A02-021": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -119590,11 +121157,11 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-021|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|44"
+          "listingKey": "FullAhead|A02-021|100|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|43"
         },
         {
           "shop": "FullAhead",
@@ -120121,6 +121688,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 100,
           "average": 100,
           "cheapest": 100,
@@ -120670,6 +122246,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -120679,7 +122265,7 @@
     },
     "A02-022": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -120687,11 +122273,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-022|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|45"
+          "listingKey": "FullAhead|A02-022|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|44"
         },
         {
           "shop": "FullAhead",
@@ -121200,6 +122786,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 80,
           "average": 80,
           "cheapest": 80,
@@ -121719,6 +123314,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -121728,7 +123333,7 @@
     },
     "A02-023": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -121736,11 +123341,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-023|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|46"
+          "listingKey": "FullAhead|A02-023|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|45"
         },
         {
           "shop": "FullAhead",
@@ -122147,6 +123752,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -122540,6 +124154,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -122549,7 +124173,7 @@
     },
     "A02-024": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -122557,11 +124181,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-024|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|47"
+          "listingKey": "FullAhead|A02-024|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|46"
         },
         {
           "shop": "FullAhead",
@@ -123036,6 +124660,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -123459,6 +125092,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -123468,7 +125111,7 @@
     },
     "A02-025": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -123476,11 +125119,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-025|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|48"
+          "listingKey": "FullAhead|A02-025|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|47"
         },
         {
           "shop": "FullAhead",
@@ -123996,6 +125639,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -124489,6 +126141,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -124498,7 +126160,7 @@
     },
     "A02-026": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -124506,11 +126168,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-026|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|49"
+          "listingKey": "FullAhead|A02-026|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|48"
         },
         {
           "shop": "FullAhead",
@@ -125093,6 +126755,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -125636,6 +127307,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -125645,9 +127326,20 @@
     },
     "A02-027": {
       "price": 80,
-      "updated": "2026-12-12",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 80,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page4/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-027|80|https://pt-fullahead.com/shopbrand/kynbs/page4/order/|49"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -126153,6 +127845,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -126636,6 +128337,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -126655,7 +128366,7 @@
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
           "updated": "2026-12-13",
           "observedDate": "2026-12-13",
-          "stale": false,
+          "stale": true,
           "type": "asking",
           "listingKey": "FullAhead|A02-028|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|1"
         },
@@ -127504,7 +129215,7 @@
     },
     "A02-029": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -127512,11 +129223,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-029|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|2"
+          "listingKey": "FullAhead|A02-029|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|1"
         },
         {
           "shop": "FullAhead",
@@ -127942,6 +129653,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -128335,6 +130055,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -128344,7 +130074,7 @@
     },
     "A02-030": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -128352,11 +130082,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-030|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|3"
+          "listingKey": "FullAhead|A02-030|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|2"
         },
         {
           "shop": "FullAhead",
@@ -128808,6 +130538,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -129251,6 +130990,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -129260,7 +131009,7 @@
     },
     "A02-031": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -129268,11 +131017,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-031|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|4"
+          "listingKey": "FullAhead|A02-031|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|3"
         },
         {
           "shop": "FullAhead",
@@ -129742,6 +131491,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -130205,6 +131963,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -130214,7 +131982,7 @@
     },
     "A02-032": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -130222,11 +131990,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-032|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|5"
+          "listingKey": "FullAhead|A02-032|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|4"
         },
         {
           "shop": "FullAhead",
@@ -130708,6 +132476,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -131197,6 +132974,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -131206,7 +132993,7 @@
     },
     "A02-033": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -131214,11 +133001,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-033|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|6"
+          "listingKey": "FullAhead|A02-033|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|5"
         },
         {
           "shop": "FullAhead",
@@ -131727,6 +133514,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -132246,6 +134042,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -132255,7 +134061,7 @@
     },
     "A02-034": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -132263,11 +134069,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-034|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|7"
+          "listingKey": "FullAhead|A02-034|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|6"
         },
         {
           "shop": "FullAhead",
@@ -132782,6 +134588,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -133311,6 +135126,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -133320,7 +135145,7 @@
     },
     "A02-035": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -133328,11 +135153,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-035|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|8"
+          "listingKey": "FullAhead|A02-035|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|7"
         },
         {
           "shop": "FullAhead",
@@ -133919,6 +135744,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -134528,6 +136362,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -134537,7 +136381,7 @@
     },
     "A02-036": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -134545,11 +136389,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-036|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|9"
+          "listingKey": "FullAhead|A02-036|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|8"
         },
         {
           "shop": "FullAhead",
@@ -135145,6 +136989,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -135764,6 +137617,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -135773,7 +137636,7 @@
     },
     "A02-037": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -135781,11 +137644,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-037|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|10"
+          "listingKey": "FullAhead|A02-037|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|9"
         },
         {
           "shop": "FullAhead",
@@ -136372,6 +138235,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -136981,6 +138853,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -136990,7 +138872,7 @@
     },
     "A02-038": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -136998,11 +138880,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-038|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|11"
+          "listingKey": "FullAhead|A02-038|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|10"
         },
         {
           "shop": "FullAhead",
@@ -137598,6 +139480,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -138217,6 +140108,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -138226,7 +140127,7 @@
     },
     "A02-039": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -138234,11 +140135,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-039|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|12"
+          "listingKey": "FullAhead|A02-039|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|11"
         },
         {
           "shop": "FullAhead",
@@ -138825,6 +140726,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -139434,6 +141344,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -139443,7 +141363,7 @@
     },
     "A02-040": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -139451,11 +141371,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-040|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|13"
+          "listingKey": "FullAhead|A02-040|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|12"
         },
         {
           "shop": "FullAhead",
@@ -140042,6 +141962,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -140651,6 +142580,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -140660,7 +142599,7 @@
     },
     "A02-041": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -140668,11 +142607,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-041|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|14"
+          "listingKey": "FullAhead|A02-041|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|13"
         },
         {
           "shop": "FullAhead",
@@ -141268,6 +143207,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -141887,6 +143835,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -141896,7 +143854,7 @@
     },
     "A02-042": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -141904,11 +143862,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-042|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|15"
+          "listingKey": "FullAhead|A02-042|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|14"
         },
         {
           "shop": "FullAhead",
@@ -142504,6 +144462,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -143123,6 +145090,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -143132,7 +145109,7 @@
     },
     "A02-043": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -143140,11 +145117,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-043|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|16"
+          "listingKey": "FullAhead|A02-043|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|15"
         },
         {
           "shop": "FullAhead",
@@ -143740,6 +145717,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -144359,6 +146345,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -144368,7 +146364,7 @@
     },
     "A02-044": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -144376,11 +146372,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-044|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|17"
+          "listingKey": "FullAhead|A02-044|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|16"
         },
         {
           "shop": "FullAhead",
@@ -144976,6 +146972,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -145595,6 +147600,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -145604,7 +147619,7 @@
     },
     "A02-045": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -145612,11 +147627,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-045|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|18"
+          "listingKey": "FullAhead|A02-045|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|17"
         },
         {
           "shop": "FullAhead",
@@ -146212,6 +148227,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -146831,6 +148855,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -146840,7 +148874,7 @@
     },
     "A02-046": {
       "price": 150,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -146848,11 +148882,11 @@
           "source": "FullAhead",
           "price": 150,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-046|150|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|19"
+          "listingKey": "FullAhead|A02-046|150|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|18"
         },
         {
           "shop": "FullAhead",
@@ -147402,6 +149436,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 150,
+          "average": 150,
+          "cheapest": 150,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 150,
@@ -147945,6 +149988,16 @@
           "cheapest": 150,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 150,
+          "median": 150,
+          "average": 150,
+          "cheapest": 150,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 150,
@@ -147953,10 +150006,21 @@
       "shopCount": 1
     },
     "A02-047": {
-      "price": 100,
-      "updated": "2026-12-09",
+      "price": 320,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 320,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-047|320|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|19"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -148021,7 +150085,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-047+%E7%AB%88%E9%96%80%E7%82%AD%E5%8D%81%E9%83%8E+R"
         }
       ],
-      "average": 100,
+      "average": 320,
       "history": [
         {
           "date": "2026-09-29",
@@ -148469,9 +150533,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 320,
+          "average": 320,
+          "cheapest": 320,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 100,
+      "marketValue": 320,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -148972,16 +151045,26 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 320,
+          "median": 320,
+          "average": 320,
+          "cheapest": 320,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 100,
+      "weightedAverage": 320,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
     },
     "A02-048": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -148989,8 +151072,8 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "FullAhead|A02-048|100|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|20"
@@ -149554,6 +151637,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 100,
@@ -150097,6 +152189,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -150106,7 +152208,7 @@
     },
     "A02-049": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -150114,8 +152216,8 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "FullAhead|A02-049|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|21"
@@ -150668,6 +152770,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 80,
@@ -151211,6 +153322,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -151220,7 +153341,7 @@
     },
     "A02-050": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -151228,8 +153349,8 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "FullAhead|A02-050|100|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|22"
@@ -151764,6 +153885,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 100,
@@ -152287,6 +154417,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -152296,7 +154436,7 @@
     },
     "A02-051": {
       "price": 100,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -152304,8 +154444,8 @@
           "source": "FullAhead",
           "price": 100,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
           "listingKey": "FullAhead|A02-051|100|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|23"
@@ -152858,6 +154998,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 100,
@@ -153401,6 +155550,16 @@
           "cheapest": 100,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 100,
@@ -153409,10 +155568,21 @@
       "shopCount": 1
     },
     "A02-052": {
-      "price": 80,
-      "updated": "2026-12-10",
+      "price": 100,
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
+        {
+          "shop": "FullAhead",
+          "source": "FullAhead",
+          "price": 100,
+          "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
+          "stale": false,
+          "type": "asking",
+          "listingKey": "FullAhead|A02-052|100|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|24"
+        },
         {
           "shop": "FullAhead",
           "source": "FullAhead",
@@ -153477,7 +155647,7 @@
           "url": "https://jp.mercari.com/search?keyword=A02-052+%E5%96%84%E9%80%B8%E3%81%AE%E5%85%84%E5%BC%9F%E5%AD%90+R"
         }
       ],
-      "average": 80,
+      "average": 100,
       "history": [
         {
           "date": "2026-09-29",
@@ -153997,9 +156167,18 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
-      "marketValue": 80,
+      "marketValue": 100,
       "mercari": {
         "status": "manual-search",
         "median": null,
@@ -154580,16 +156759,26 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 100,
+          "median": 100,
+          "average": 100,
+          "cheapest": 100,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
-      "weightedAverage": 80,
+      "weightedAverage": 100,
       "confidence": "low",
       "listingCount": 1,
       "shopCount": 1
     },
     "A02-053": {
       "price": 80,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -154597,11 +156786,11 @@
           "source": "FullAhead",
           "price": 80,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-053|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|24"
+          "listingKey": "FullAhead|A02-053|80|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|25"
         },
         {
           "shop": "FullAhead",
@@ -155208,6 +157397,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 80,
           "average": 80,
           "cheapest": 80,
@@ -155827,6 +158025,16 @@
           "cheapest": 80,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 80,
+          "median": 80,
+          "average": 80,
+          "cheapest": 80,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 80,
@@ -155836,7 +158044,7 @@
     },
     "A02-054": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -155844,11 +158052,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-054|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|25"
+          "listingKey": "FullAhead|A02-054|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|26"
         },
         {
           "shop": "FullAhead",
@@ -156381,6 +158589,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -156930,6 +159147,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -156939,7 +159166,7 @@
     },
     "A02-055": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -156947,11 +159174,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-055|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|26"
+          "listingKey": "FullAhead|A02-055|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|27"
         },
         {
           "shop": "FullAhead",
@@ -157484,6 +159711,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -158033,6 +160269,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -158042,7 +160288,7 @@
     },
     "A02-056": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -158050,11 +160296,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-056|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|27"
+          "listingKey": "FullAhead|A02-056|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|28"
         },
         {
           "shop": "FullAhead",
@@ -158578,6 +160824,15 @@
         },
         {
           "date": "2026-12-13",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
           "market": 50,
           "average": 50,
           "cheapest": 50,
@@ -159117,6 +161372,16 @@
           "cheapest": 50,
           "listingCount": 1,
           "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
         }
       ],
       "weightedAverage": 50,
@@ -159126,7 +161391,7 @@
     },
     "A02-057": {
       "price": 50,
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "sources": [],
       "offers": [
         {
@@ -159134,11 +161399,11 @@
           "source": "FullAhead",
           "price": 50,
           "url": "https://pt-fullahead.com/shopbrand/kynbs/page5/order/",
-          "updated": "2026-12-13",
-          "observedDate": "2026-12-13",
+          "updated": "2026-12-16",
+          "observedDate": "2026-12-16",
           "stale": false,
           "type": "asking",
-          "listingKey": "FullAhead|A02-057|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|28"
+          "listingKey": "FullAhead|A02-057|50|https://pt-fullahead.com/shopbrand/kynbs/page5/order/|29"
         },
         {
           "shop": "FullAhead",
@@ -159751,6 +162016,15 @@
           "listingCount": 1,
           "shopCount": 1,
           "confidence": "low"
+        },
+        {
+          "date": "2026-12-16",
+          "market": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "shopCount": 1,
+          "confidence": "low"
         }
       ],
       "marketValue": 50,
@@ -160357,6 +162631,16 @@
         },
         {
           "date": "2026-12-13",
+          "shop": "FullAhead",
+          "price": 50,
+          "median": 50,
+          "average": 50,
+          "cheapest": 50,
+          "listingCount": 1,
+          "type": "asking"
+        },
+        {
+          "date": "2026-12-16",
           "shop": "FullAhead",
           "price": 50,
           "median": 50,

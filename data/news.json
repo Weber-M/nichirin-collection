@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "source": "https://p.eagate.573.jp/game/kimetsu/bslash/news/index.html",
   "items": [
+    {
+      "date": "2026.12.16",
+      "title": "集めて応募！アイテムカードキャンペーン開催！ いろいろなモードでバトルして特別なカードをゲットしよう！",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/campaign/item/1/index.html"
+    },
+    {
+      "date": "2026.12.15",
+      "title": "バトル中の効果の修正のお知らせ",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1215.html"
+    },
+    {
+      "date": "2026.12.14",
+      "title": "ゲーム内イベント「バトスラビンゴ」開催！",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/event/bingo/index.html"
+    },
     {
       "date": "2026.12.08",
       "title": "バージョンアップのお知らせ",
@@ -86,21 +101,6 @@
       "date": "2026.10.19",
       "title": "お店で冨岡義勇のPRカードを手に入れよう！",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1019_2.html"
-    },
-    {
-      "date": "2026.10.19",
-      "title": "『ジャンプフェスタ2027』に出展決定！",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1019_1.html"
-    },
-    {
-      "date": "2026.10.14",
-      "title": "ゲーム内イベント「第2回 全集中！チャレンジバトル」開催！",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/event/challenge/002/index.html"
-    },
-    {
-      "date": "2026.10.14",
-      "title": "バージョンアップのお知らせ",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1014.html"
     }
   ]
 }
