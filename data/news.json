@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "https://p.eagate.573.jp/game/kimetsu/bslash/news/index.html",
   "items": [
+    {
+      "date": "2026.12.23",
+      "title": "バージョンアップのお知らせ",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1223.html"
+    },
     {
       "date": "2026.12.16",
       "title": "集めて応募！アイテムカードキャンペーン開催！ いろいろなモードでバトルして特別なカードをゲットしよう！",
@@ -96,11 +101,6 @@
       "date": "2026.10.20",
       "title": "ランクマッチ調整のお知らせ",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1020.html"
-    },
-    {
-      "date": "2026.10.19",
-      "title": "お店で冨岡義勇のPRカードを手に入れよう！",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1019_2.html"
     }
   ]
 }
