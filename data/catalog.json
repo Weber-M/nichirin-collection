@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updated": "2026-10-05",
+  "version": 7,
+  "updated": "2026-12-25",
   "sets": [
     {
       "id": "A01",
@@ -31,6 +31,28 @@
       "sources": [],
       "promoSets": [
         "P02"
+      ]
+    },
+    {
+      "id": "A03",
+      "name": "A03 / 第3弾",
+      "cardCount": 60,
+      "sources": [
+        {
+          "name": "FullAhead A03",
+          "url": "https://pt-fullahead.com/shopbrand/kynbs-a03/"
+        },
+        {
+          "name": "カードショップ カリントウ A03",
+          "url": "https://item.rakuten.co.jp/karintou10/c/0000006165/"
+        },
+        {
+          "name": "公式カードリスト",
+          "url": "https://p.eagate.573.jp/game/kimetsu/bslash/card/index.html?part=3"
+        }
+      ],
+      "promoSets": [
+        "P03"
       ]
     }
   ],
@@ -673,6 +695,32 @@
       "imageSource": "shop"
     },
     {
+      "id": "P02-001",
+      "set": "A02",
+      "promoSet": "P02",
+      "name": "煉獄杏寿郎",
+      "rarity": "PR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "imageSource": "pending-user-image",
+      "releaseDate": "2026-09-17",
+      "promoSource": "日輪刀手引ノ書・壱 同梱カード"
+    },
+    {
+      "id": "P02-002",
+      "set": "A02",
+      "promoSet": "P02",
+      "name": "胡蝶しのぶ",
+      "rarity": "PR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "imageSource": "pending-user-image",
+      "releaseDate": "2026-09-18",
+      "promoSource": "Vジャンプ2026年11月号 付録"
+    },
+    {
       "id": "A02-001",
       "set": "A02",
       "name": "竈門炭治郎",
@@ -1288,30 +1336,618 @@
       "imageSource": null
     },
     {
-      "id": "P02-001",
-      "set": "A02",
-      "promoSet": "P02",
-      "name": "煉獄杏寿郎",
+      "id": "P03-001",
+      "set": "A03",
+      "promoSet": "P03",
+      "name": "猗窩座",
       "rarity": "PR",
       "img": null,
       "back": null,
       "price": null,
-      "imageSource": "pending-user-image",
-      "releaseDate": "2026-09-17",
-      "promoSource": "日輪刀手引ノ書・壱 同梱カード"
+      "type": "promo",
+      "imageSource": "pending-image",
+      "releaseDate": "2026-12-04",
+      "promoSource": "最強ジャンプ2027年1月号 付録"
     },
     {
-      "id": "P02-002",
-      "set": "A02",
-      "promoSet": "P02",
-      "name": "胡蝶しのぶ",
-      "rarity": "PR",
+      "id": "A03-001",
+      "set": "A03",
+      "name": "竈門炭治郎",
+      "rarity": "UR",
+      "img": "https://eacache.s.konaminet.jp/game/kimetsu/bslash/item/card/img.html?c=8c82b740d2b28adc13393c0f94165e6b",
+      "back": "https://eacache.s.konaminet.jp/game/kimetsu/bslash/item/card/img_back.html?c=8c82b740d2b28adc13393c0f94165e6b",
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-002",
+      "set": "A03",
+      "name": "竈門禰豆子",
+      "rarity": "UR",
       "img": null,
       "back": null,
       "price": null,
-      "imageSource": "pending-user-image",
-      "releaseDate": "2026-09-18",
-      "promoSource": "Vジャンプ2026年11月号 付録"
+      "type": "battle"
+    },
+    {
+      "id": "A03-003",
+      "set": "A03",
+      "name": "竈門禰豆子",
+      "rarity": "UR*",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-004",
+      "set": "A03",
+      "name": "我妻善逸",
+      "rarity": "UR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-005",
+      "set": "A03",
+      "name": "我妻善逸",
+      "rarity": "UR*",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-006",
+      "set": "A03",
+      "name": "嘴平伊之助",
+      "rarity": "UR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-007",
+      "set": "A03",
+      "name": "胡蝶しのぶ",
+      "rarity": "UR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-008",
+      "set": "A03",
+      "name": "煉獄杏寿郎",
+      "rarity": "UR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-009",
+      "set": "A03",
+      "name": "煉獄杏寿郎",
+      "rarity": "MR",
+      "img": "https://eacache.s.konaminet.jp/game/kimetsu/bslash/item/card/img.html?c=89bc6960413d32c27a0258a3f2b0faba",
+      "back": "https://eacache.s.konaminet.jp/game/kimetsu/bslash/item/card/img_back.html?c=89bc6960413d32c27a0258a3f2b0faba",
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-010",
+      "set": "A03",
+      "name": "猗窩座",
+      "rarity": "UR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-011",
+      "set": "A03",
+      "name": "猗窩座",
+      "rarity": "UR*",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-012",
+      "set": "A03",
+      "name": "竈門炭治郎",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-013",
+      "set": "A03",
+      "name": "竈門禰豆子",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-014",
+      "set": "A03",
+      "name": "我妻善逸",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-015",
+      "set": "A03",
+      "name": "嘴平伊之助",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-016",
+      "set": "A03",
+      "name": "冨岡義勇",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-017",
+      "set": "A03",
+      "name": "胡蝶しのぶ",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-018",
+      "set": "A03",
+      "name": "煉獄杏寿郎",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-019",
+      "set": "A03",
+      "name": "魘夢",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-020",
+      "set": "A03",
+      "name": "猗窩座",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-021",
+      "set": "A03",
+      "name": "竈門炭治郎",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-022",
+      "set": "A03",
+      "name": "嘴平伊之助",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-023",
+      "set": "A03",
+      "name": "不死川玄弥",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-024",
+      "set": "A03",
+      "name": "冨岡義勇",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-025",
+      "set": "A03",
+      "name": "胡蝶しのぶ",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-026",
+      "set": "A03",
+      "name": "煉獄杏寿郎",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-027",
+      "set": "A03",
+      "name": "村田",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-028",
+      "set": "A03",
+      "name": "鱗滝左近次",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-029",
+      "set": "A03",
+      "name": "錆兎",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-030",
+      "set": "A03",
+      "name": "魘夢",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-031",
+      "set": "A03",
+      "name": "猗窩座",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-032",
+      "set": "A03",
+      "name": "竈門炭治郎",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-033",
+      "set": "A03",
+      "name": "竈門禰豆子",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-034",
+      "set": "A03",
+      "name": "我妻善逸",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-035",
+      "set": "A03",
+      "name": "嘴平伊之助",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-036",
+      "set": "A03",
+      "name": "不死川玄弥",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-037",
+      "set": "A03",
+      "name": "冨岡義勇",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-038",
+      "set": "A03",
+      "name": "村田",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-039",
+      "set": "A03",
+      "name": "鱗滝左近次",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-040",
+      "set": "A03",
+      "name": "錆兎",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-041",
+      "set": "A03",
+      "name": "真菰",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-042",
+      "set": "A03",
+      "name": "朱紗丸",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-043",
+      "set": "A03",
+      "name": "矢琶羽",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-044",
+      "set": "A03",
+      "name": "累",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-045",
+      "set": "A03",
+      "name": "魘夢",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "battle"
+    },
+    {
+      "id": "A03-046",
+      "set": "A03",
+      "name": "鬼舞辻無惨 擬態”芸妓”",
+      "rarity": "SR",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-047",
+      "set": "A03",
+      "name": "煉獄瑠火",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-048",
+      "set": "A03",
+      "name": "煉獄槇寿郎",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-049",
+      "set": "A03",
+      "name": "竈門葵枝",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-050",
+      "set": "A03",
+      "name": "杏寿郎の夢",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-051",
+      "set": "A03",
+      "name": "炭治郎の夢",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-052",
+      "set": "A03",
+      "name": "善逸の夢",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-053",
+      "set": "A03",
+      "name": "伊之助の夢",
+      "rarity": "R",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-054",
+      "set": "A03",
+      "name": "無限列車の車掌",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-055",
+      "set": "A03",
+      "name": "光る小人",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-056",
+      "set": "A03",
+      "name": "魘夢に協力する四人組",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-057",
+      "set": "A03",
+      "name": "下弦の弐",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-058",
+      "set": "A03",
+      "name": "下弦の参",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-059",
+      "set": "A03",
+      "name": "下弦の肆",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
+    },
+    {
+      "id": "A03-060",
+      "set": "A03",
+      "name": "下弦の陸",
+      "rarity": "C",
+      "img": null,
+      "back": null,
+      "price": null,
+      "type": "support"
     }
   ]
 }
