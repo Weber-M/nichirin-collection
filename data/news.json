@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "source": "https://p.eagate.573.jp/game/kimetsu/bslash/news/index.html",
   "items": [
+    {
+      "date": "2026.12.28",
+      "title": "12月28日は竈門禰󠄀豆子の誕生日！",
+      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1228.html"
+    },
     {
       "date": "2026.12.23",
       "title": "バージョンアップのお知らせ",
@@ -96,11 +101,6 @@
       "date": "2026.10.26",
       "title": "不具合対応のお知らせ",
       "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1026.html"
-    },
-    {
-      "date": "2026.10.20",
-      "title": "ランクマッチ調整のお知らせ",
-      "url": "https://p.eagate.573.jp/game/kimetsu/bslash/news/2026/1020.html"
     }
   ]
 }
